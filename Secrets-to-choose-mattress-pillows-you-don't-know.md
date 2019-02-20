@@ -20,7 +20,7 @@ In addition to the material selection, the choice of code templates that match t
 
 The choice of color is equally important in the bedroom space. If the room color with the mattress pillow is not harmonious together, it is easy to cause eye aches for the user. So, choosing colors for pillow blankets is also the necessary element to the mind. Some ways to select colors for a set of terminal sheets such as picking tones, or opposing colors, pale colors are also used in recent times. can also be combined with the wall color and curtains, or interior decorations
 
-Raw materials, origin, price or color are the essential elements for you to consider before purchasing blanket mattress pillows. Besides, the purchase place is also the necessary element, so if you are asked to buy a mattress pillow, then you can drop through the store for specific advice. All types of pillows from color to size are suitable for king size mattress: **[click here to see more](https://medium.com/@colorpop1102/best-king-size-mattress-df1b281366b9)**
+Raw materials, origin, price or color are the essential elements for you to consider before purchasing blanket mattress pillows. Besides, the purchase place is also the necessary element, so if you are asked to buy a mattress pillow, then you can drop through the store for specific advice. All types of pillows from color to size are suitable for king size mattress: **[click here to see more](https://sites.google.com/view/best-king-twin-queen-mattress/top-quality-king-size-mattress-buy-cheap-king-size-mattress)**
 
 To us, you may not only be asked to answer, consult your care, but also the opportunity to receive a variety of attractive gifts. To the right shop nearest to select a quality product 
 
